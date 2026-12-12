@@ -54,15 +54,18 @@ Password: 123456
 
 20 tests passed in 9 seconds in the local development environment.
 
+
+
 ## Screenshots
 
-![Login](docs/login.png)
+<p align="center">
+  <img src="docs/login.jpg" width="200" />
+  <img src="docs/catalog.jpg" width="200" />
+  <img src="docs/details.jpg" width="200" />
+  <img src="docs/library.jpg" width="200" />
+  <img src="docs/screenshot_about_release.jpg" width="200" />
+</p>
 
-![Catalog](docs/catalog.png)
-
-![Details](docs/details.png)
-
-![Library](docs/library.png)
 
 ## Current Limitations
 
